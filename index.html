@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Local E-Learning Platform</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>📚 Free Learning Hub</h1>
+    <p>Access free educational resources</p>
+</header>
+
+<section class="filter">
+    <button onclick="filterCourse('all')">All</button>
+    <button onclick="filterCourse('math')">Math</button>
+    <button onclick="filterCourse('science')">Science</button>
+    <button onclick="filterCourse('coding')">Coding</button>
+</section>
+
+<section id="courses">
+
+    <div class="course math">
+        <h2>Basic Algebra</h2>
+        <iframe width="300" height="200"
+        src="https://www.youtube.com/embed/Z8dN1d2X0kA"
+        allowfullscreen></iframe>
+        <a href="resources/sample.pdf" download>Download Notes</a>
+    </div>
+
+    <div class="course science">
+        <h2>Physics Basics</h2>
+        <iframe width="300" height="200"
+        src="https://www.youtube.com/embed/2i8R1eKk6tI"
+        allowfullscreen></iframe>
+    </div>
+
+    <div class="course coding">
+        <h2>HTML for Beginners</h2>
+        <iframe width="300" height="200"
+        src="https://www.youtube.com/embed/pQN-pnXPaVg"
+        allowfullscreen></iframe>
+    </div>
+
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
